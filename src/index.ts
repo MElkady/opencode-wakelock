@@ -7,7 +7,7 @@ const STARTED = "session.execution.started" as const
 const ENDED = ["session.execution.succeeded", "session.execution.failed", "session.execution.interrupted"] as const
 
 export default Plugin.define({
-  id: "opencode.wakelock",
+  id: "wakelock",
   async setup(ctx) {
     if (process.platform !== "darwin") {
       console.log("[wakelock] macOS only, plugin inactive")

@@ -1,6 +1,6 @@
 # opencode-wakelock
 
-Keep your machine awake **only while an OpenCode agent is actually working**. When the agent finishes, normal sleep resumes.
+Keep your machine awake **while an OpenCode agent is actually working**. When the agent finishes, normal sleep resumes.
 
 ## Requirements
 
@@ -35,7 +35,7 @@ Config changes apply live; no restart needed.
 opencode plugin remove opencode-wakelock
 ```
 
-or add `"-opencode.wakelock"` to the `plugins` array.
+or add `"-wakelock"` to the `plugins` array.
 
 ## Development
 
